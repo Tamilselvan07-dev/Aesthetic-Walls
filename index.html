@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aesthetic Walls | Wall posters in Coimbatore</title>
+  <meta name="description" content="Wall posters for every room. Pick a poster and order on WhatsApp.">
+  <link rel="icon" href="images/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+
+  <header class="nav glass">
+    <a class="brand" href="#home"><img src="images/logo.png" alt="">Aesthetic Walls</a>
+    <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+    <nav id="links">
+      <a href="#posters">Posters</a><a href="#sizes">Sizes</a><a href="#custom">Custom</a>
+      <a href="#order">How to order</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <h1>Make your walls speak</h1>
+        <p>Empty wall? Pick a poster you love and send it to us on WhatsApp.</p>
+        <div class="actions">
+          <a class="btn" href="#posters">See posters</a>
+          <a class="btn ghost" data-wa="Hi, I want to know about your posters.">Chat on WhatsApp</a>
+        </div>
+      </div>
+      <div class="wall" aria-hidden="true">
+        <img src="images/murugan.jpg" alt=""><img src="images/AW008.jpg" alt="">
+        <img src="images/silambarasan.jpg" alt=""><img src="images/vinyl.jpg" alt="">
+        <img src="images/thala.jpg" alt="">
+      </div>
+    </section>
+
+    <section id="posters">
+  <h2>Pick your poster</h2>
+  <p class="lead">Tap a poster to see it bigger, then enquire on WhatsApp.</p>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"><p>Loading posters…</p></div>
+</section>
+
+    <section id="sizes">
+      <h2>Four sizes</h2>
+      <p class="lead">Shown to scale, so you can compare before you order.</p>
+      <div class="sizes glass">
+        <figure style="--w:297"><div></div><figcaption><b>A3</b>12 × 18 Inch</figcaption></figure>
+        <figure style="--w:210"><div></div><figcaption><b>A4</b>8 × 12 Inch</figcaption></figure>
+        <figure style="--w:148"><div></div><figcaption><b>A5</b>9 × 6 Inch</figcaption></figure>
+        <figure style="--w:105"><div></div><figcaption><b>A6</b>4 × 6  Inch</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="split" id="custom">
+      <img class="shot" src="images/framesize1.jpg" alt="Custom framed posters above a bed">
+      <div class="glass panel">
+        <h2>Your photo, your wall</h2>
+        <p>Send us your photo, quote or artwork and we will make it into a poster. Custom sizes are possible too.</p>
+        <a class="btn" data-wa="Hi, I want a custom poster. I will share my photo here.">Order a custom poster</a>
+      </div>
+    </section>
+
+    <section id="order">
+      <h2>How to order</h2>
+      <ol class="steps">
+        <li class="glass"><h3>Choose a poster</h3><p>Browse the wall above and tap Enquire.</p></li>
+        <li class="glass"><h3>Send the message</h3><p>WhatsApp opens with the poster name and code. Press send.</p></li>
+        <li class="glass"><h3>Confirm with us</h3><p>We reply with price, size and delivery details.</p></li>
+      </ol>
+      <p class="note">Cash on delivery is not available right now.</p>
+    </section>
+  </main>
+
+  <footer id="contact" class="glass">
+    <div>
+      <img src="images/logo.png" alt="Aesthetic Walls" class="flogo">
+      <p>Art that transforms your space.</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <a data-wa="Hi Aesthetic Walls">WhatsApp</a>
+      <a id="insta" target="_blank" rel="noopener">Instagram</a>
+      <p id="city"></p>
+    </div>
+    <div>
+      <h3>Pages</h3>
+      <a href="#posters">Posters</a><a href="#custom">Custom poster</a><a href="#order">How to order</a>
+    </div>
+    <small>© <span id="year"></span> Aesthetic Walls</small>
+  </footer>
+
+  <dialog id="viewer" aria-labelledby="vname">
+  <button class="close" aria-label="Close">×</button>
+  <h3 id="vname"></h3><small></small>
+  <div class="deck"></div>
+  <p class="hint"></p>
+  <div class="controls">
+    <button class="round prev" aria-label="Previous photo">‹</button>
+    <button class="btn wa">Enquire on WhatsApp</button>
+    <button class="round next" aria-label="Next photo">›</button>
+  </div>
+</dialog>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="config.js"></script>
+  <script src="store.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

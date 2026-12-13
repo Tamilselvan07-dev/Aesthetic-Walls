@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Admin | Aesthetic Walls</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+  <main>
+    <header><h2>Poster admin</h2><a href="index.html">View website</a><button class="btn ghost" id="logout" hidden>Log out</button></header>
+    <p id="demo" class="glass box" hidden>Demo mode: changes are saved only in this browser. Add the Supabase details in config.js to go live.</p>
+    <p id="status" role="status"></p>
+
+    <form id="login" class="glass box" hidden>
+      <label>Email<input type="email" name="email" required autocomplete="username"></label>
+      <label>Password<input type="password" name="password" required autocomplete="current-password"></label>
+      <button class="btn">Log in</button>
+    </form>
+
+    <div id="panel" hidden>
+      <form id="add" class="glass box">
+        <label>Poster photos (select one or many, up to 10)<input type="file" name="photo" accept="image/*" multiple required></label>
+        <label>Name<input name="name" required maxlength="60"></label>
+        <label>Code<input name="code" required maxlength="12"></label>
+        <label>Category<select name="category"></select></label>
+        <label id="newbox" hidden>New category name<input name="newcategory" maxlength="30"></label>
+        <button class="btn">Add poster</button>
+      </form>
+      <div id="rows"></div>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="config.js"></script>
+  <script src="store.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
