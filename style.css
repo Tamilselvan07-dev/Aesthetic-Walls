@@ -76,7 +76,7 @@ section{padding:80px 0}
 
 .sizes{display:flex;align-items:flex-end;justify-content:center;gap:4%;padding:40px 20px;border-radius:24px}
 .sizes figure{width:calc(var(--w) / 297 * 34%);max-width:calc(var(--w) * .9px);text-align:center}
-.sizes div{aspect-ratio:210/297;border:5px solid var(--ivory);background:url("images/AW008.jpg") center/cover}
+.sizes div{aspect-ratio:210/297;border:5px solid var(--ivory);background:url("images/frame1.jpg") center/cover}
 .sizes figcaption{font-size:.8rem;margin-top:10px}
 .sizes b{display:block;font:600 1.6rem "Cormorant Garamond",serif}
 
